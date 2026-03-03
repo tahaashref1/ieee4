@@ -1,0 +1,102 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 95%;
+    margin: auto;
+    margin-top: 40px;
+}
+nav{
+    background-color: #003466;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 10vh;
+    position: sticky;
+    top: 0;
+}
+ul{
+    list-style: none;
+    display: flex;
+}
+li{
+    padding-right: 20px;
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 18px;
+}
+img{
+    margin-left: 20px;
+}
+.background{
+    height: 80vh;
+    background-image: url(../images/phantom-blade-zero-3840x2160-25028.jpg);
+    background-position: top;
+    background-size:cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    overflow: hidden;
+}
+.about{
+    width: 30%;
+    height: 70%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 25px;
+    line-height: 2;
+}
+.about img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #003466;;
+}
+.about h1{
+    color: #DDDDDD;
+    font-size: 50px;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+.about p{
+    color: #DDDDDD;
+    font-size: xx-large;
+}
+.me{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 20px;
+}
+.cardes{
+    text-align: center;
+    background-color: #E8ECEF;
+    height: 450px;
+    margin-bottom:50px;
+}
+.cards{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 30px;
+}
+.card{
+    background-color: #ffff;
+    height: 60%;
+    width: 330px;
+    border: 1.5px solid;
+}
+.card img{
+    margin: 10px auto;
+}
+.cardes h4{
+    margin-bottom: 10px;
+}
+.cardes h4:nth-child(1){
+    padding-top: 30px;
+    font-weight: bolder;
+}
